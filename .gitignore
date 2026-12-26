@@ -1,0 +1,28 @@
+# Build output. The .syso files in cmd/bauderick are NOT build output: they hold
+# the manifest and icon, and "go build" needs them.
+*.exe
+/bauderick
+*.exe~
+*.test
+*.out
+*.prof
+/dist/
+
+# Written by the program when run with -config inside the repository
+crash-*.log
+settings.json.bad-*
+
+# Editors, tools and the system
+.vscode/
+.idea/
+.claude/
+*.bak
+debug.log
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Private notes and reference pictures
+/original-instructions/

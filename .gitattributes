@@ -1,0 +1,10 @@
+# Text is stored and checked out with LF, which gofmt expects on Windows too.
+* text=auto eol=lf
+
+*.star linguist-language=Starlark
+
+*.syso binary
+*.exe  binary
+*.ico  binary
+*.jpg  binary
+*.png  binary
